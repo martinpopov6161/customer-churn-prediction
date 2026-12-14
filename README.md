@@ -37,7 +37,14 @@ We first check rows, columns, missing values, and the churn balance. We then com
 
 ## Results from the saved run
 
-On the stratified test set of 1,761 customers, logistic regression scored 0.807 accuracy and 0.604 F1. The decision tree scored 0.785 accuracy and 0.585 F1. The tree's recall was slightly higher (0.570 versus 0.555), while logistic regression had higher precision (0.664 versus 0.600). This is one split of a fictional sample, so it is not a guarantee of performance on real customers. See the notebook for the full results and interpretation.
+The table shows the scores on the same stratified test set of 1,761 customers.
+
+| Model | Accuracy | Precision | Recall | F1 |
+| --- | ---: | ---: | ---: | ---: |
+| Logistic regression | 0.807 | 0.664 | 0.555 | 0.604 |
+| Decision tree | 0.785 | 0.600 | 0.570 | 0.585 |
+
+Logistic regression had higher accuracy, precision, and F1. The decision tree found a slightly larger share of churners, as shown by its higher recall. These scores come from one split of a fictional sample and do not guarantee performance on real customers. See the notebook for the full results and interpretation.
 
 ## Important limits
 
